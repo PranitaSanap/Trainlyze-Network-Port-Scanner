@@ -1,0 +1,6 @@
+Target,IPv4,TCP port,Status,Usual service
+localhost,127.0.0.1,7998,Closed,Unlisted
+localhost,127.0.0.1,7999,Closed,Unlisted
+localhost,127.0.0.1,8000,Closed,Unlisted
+localhost,127.0.0.1,8001,Closed,Unlisted
+localhost,127.0.0.1,8002,Closed,Unlisted
